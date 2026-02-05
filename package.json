@@ -1,0 +1,24 @@
+{
+  "name": "sut-pay",
+  "version": "1.0.0",
+  "description": "SDK for accepting SUT (SuperTrust) token payments on Polygon",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["sut", "supertrust", "polygon", "crypto", "payment", "token", "web3", "telegram", "bot"],
+  "author": "SUT AI Bot",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cryptoaibot1738728800/sut-pay"
+  },
+  "dependencies": {
+    "ethers": "^6.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
